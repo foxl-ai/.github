@@ -6,8 +6,8 @@
 
 <p align="center">
   <strong>Your day. A little lighter.</strong><br />
-  A personal AI agent for research, writing, and everyday work.<br />
-  At home on your desktop. Ready on your phone.
+  Your personal AI agent for orders, bookings, mail, your calendar and meeting notes.<br />
+  It works on your own computer, and your phone keeps you posted.
 </p>
 
 <p align="center">
@@ -24,14 +24,12 @@
 </p>
 
 <p align="center">
-  <a href="https://foxl.ai/demos/first-screen/desktop-chat.mp4">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/desktop-dark.webp" />
-      <img src="assets/readme/desktop-light.webp" width="100%" alt="Foxl Desktop turns a short request into a launch plan, alongside the Foxl chat companion on iPhone." />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/desktop-dark.webp" />
+    <img src="assets/readme/desktop-light.webp" width="100%" alt="Foxl on a Mac, in a chat called Saturday move checklist. Asked to look through the move folder and say what to get done tonight, Foxl worked for 23 seconds and answers with a table of three tasks, why each is for tonight and how long it takes: book the freight elevator at Maple Street for Saturday 9 to 12, forward the mail to 412 Maple Street, and book the internet install at Maple Street. The rest can wait for its day." />
+  </picture>
 </p>
-<p align="center"><sub>A thought becomes a plan. Real screens from Foxl Desktop and iPhone. <a href="https://foxl.ai/demos/first-screen/desktop-chat.mp4">Watch the Desktop demo ↗</a></sub></p>
+<p align="center"><sub>One request, a folder of moving notes, and a short table of what to do tonight. The Foxl 0.11.0 desktop app on a made-up week: the names, addresses and the chat's words were written for the picture.</sub></p>
 
 ## Agents for the rest of us
 
@@ -49,20 +47,21 @@ the distance between an ordinary person and work that is finished.
 
 | | | |
 | :--- | :--- | :--- |
-| **Desktop** | Think it through. Put it to work. Your agent runs on your own computer, with the files, browser, and permissions you give it. | [foxl.ai][web] |
-| **Notes** | Keep the conversation. Record a meeting, follow the transcript, and leave with a summary you can return to. | [foxl.ai/notes][notes] |
-| **Code** | Give the task some room. Cloud agents take a task and hand back a pull request. Private beta. | [foxl.ai/code][code] |
+| **Hand it off** | Ask once. Approve it in one tap. Foxl does the errand on your own computer, with the files, browser, and permissions you give it, and brings you one clear card when it needs your OK. | [foxl.ai][web] |
+| **The Foxl computer** | Keeps going while your Mac sleeps. A chat can work in the cloud on your Foxl credits, kept apart from your Mac's files and memory. Your Mac stays free and is the default. | [How it works][foxl-computer] |
+| **On your phone** | Your desk keeps working. Take Foxl with you: the brief a schedule writes, the steps that wait for your OK, and your meeting notes. | [Connect your phone][phone] |
+| **Notes** | Your next meeting. With you in mind. Record a meeting, follow live captions with a translation under each line, and leave with the decisions, owners and dates. | [foxl.ai/notes][notes] |
 
-One version number, one changelog, three products that share the same agent.
+One version number, one changelog, one agent on your computer, in the cloud, and on your phone.
 
 ## The ideas behind Foxl
 
 Good software should leave you more room for the work that matters.
 
 - **Make room for attention.** One calm workspace, with detail available as the work calls for it.
-- **Keep you in control.** You choose the model and the permissions, and you can see what your agent is doing.
+- **Keep you in control.** You choose the model and the permissions. When a step needs your OK, Foxl asks on one clear card, and the chat shows what it did.
 - **Let context carry forward.** Memory stays yours to read and edit, as plain Markdown on your own machine.
-- **Respect your choices.** An account you already have, a provider API key, or a model running on your own hardware.
+- **Respect your choices.** Foxl's own models, an account you already use, a provider API key, or a model running on your own hardware.
 
 ## Get started
 
@@ -70,9 +69,10 @@ Good software should leave you more room for the work that matters.
 brew install --cask foxl-ai/tap/foxl
 ```
 
-Or take the direct download for [macOS][macos], [Windows][windows],
-[Linux][linux], [iPhone and iPad][ios], or [Android][android]. Nothing to
-install to try it in a browser: [app.foxl.ai][app].
+Or take the direct download for [macOS][macos], [Windows][windows], or
+[Linux][linux]. On iPhone and iPad, get Foxl from the [App Store][ios-store] or
+join the [TestFlight beta][ios]. On Android, install the
+[APK][android]. In a browser, open [app.foxl.ai][app].
 
 ## Open at the edges
 
@@ -98,10 +98,12 @@ For a security issue, write to [security@foxl.ai](mailto:security@foxl.ai) priva
 
 [web]: https://foxl.ai
 [notes]: https://foxl.ai/notes
-[code]: https://foxl.ai/code
+[foxl-computer]: https://docs.foxl.ai/docs/desktop/foxl-computer
+[phone]: https://docs.foxl.ai/docs/get-started/desktop-relay
 [app]: https://app.foxl.ai
 [macos]: https://github.com/foxl-ai/foxl/releases/latest/download/Foxl-latest-universal.dmg
 [windows]: https://github.com/foxl-ai/foxl/releases/latest/download/Foxl-latest-setup.exe
 [linux]: https://github.com/foxl-ai/foxl/releases/latest/download/Foxl-latest.AppImage
+[ios-store]: https://apps.apple.com/app/id6778292200
 [ios]: https://testflight.apple.com/join/VpG4EK19
 [android]: https://github.com/foxl-ai/foxl/releases/latest/download/Foxl-latest.apk
